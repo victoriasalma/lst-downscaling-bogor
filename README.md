@@ -5,7 +5,7 @@ I was working on my final project in my undergraduate study about Urban Heat, be
 The only free thermal imagery that I could use are from Landsat, which had the 30 m pixel grid. And there is Sentinel, which had more higher resolution with 10 m pixel grid, too bad they didn't capture thermal emission.
 
 ## here is the main result
-![LST before and after downscaling](images/before_after.png)
+![LST before and after downscaling](before_after.png)
 
 ## DATA
 - Landsat 9 - LST, NDVI, NDBI, NDWI
